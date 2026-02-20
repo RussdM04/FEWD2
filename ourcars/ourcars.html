@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ourcars.css">
+    <title>La Atelier | Our Cars</title>
+</head>
+<body>
+  <div class="container">
+    <h1 id="welcome-message"></h1>
+</div>
+<script>
+    // Retrieve the user's name from the URL parameters
+    const urlParams = new URLSearchParams(window.location.search);
+    const username = urlParams.get('username');
+
+    // Display the welcome message on the page
+    document.getElementById('welcome-message').innerText = `Welcome, ${username}!`;
+
+    // Show an alert with the welcome message
+    if (username) {
+        alert(`Welcome, ${username}!`);
+    }
+</script>
+    <div class="col">
+        <div class="cards">
+          <a href="../contacts/contact.html" class="card card-1">
+            <div class="card-head">
+              <h5>Volvo | $69/day</h5>
+              <p>
+                Volvo, the perfect combination of safety and comfort, is
+                an ideal option for urban and non-urban use. It stands out
+                with its spacious interior and innovative security
+                technologies.
+              </p>
+            </div>
+          </a>
+          <a href="../contacts/contact.html" class="card card-2">
+            <div class="card-head">
+              <h5>Audi | $99/day</h5>
+              <p>
+                The Audi  offers a perfect blend of style and performance,
+                establishing itself as a leader in its class. With its sleek
+                design and cutting-edge technology, it's a standout choice.
+              </p>
+            </div>
+          </a>
+          <a href="../contacts/contact.html" class="card card-3">
+            <div class="card-head">
+              <h5>BMW | $101/day</h5>
+              <p>
+                The BMW  is renowned for its dynamic driving
+                experience and luxurious interior. Sporting a sleek design and
+                powerful engine options, it remains a top pick.
+              </p>
+            </div>
+          </a>
+          <a href="../contacts/contact.html" class="card card-4">
+            <div class="card-head">
+              <h5>Mercedes-Benz | $89/day</h5>
+              <p>
+                The Mercedes-Benz C-Class is synonymous with luxury and
+                refinement, delivering a blend of elegance and comfort. With
+                its premium interior design and smooth ride, it sets the
+                standard.
+              </p>
+            </div>
+          </a>
+          <a href="../contacts/contact.html" class="card card-5">
+            <div class="card-head">
+              <h5>Toyota | $50/day</h5>
+              <p>
+                The Toyota Camry is known for its reliability and fuel efficiency, making it a popular choice among consumers. With its comfortable ride and spacious interior, it's perfect for daily commuting.
+              </p>
+            </div>
+          </a>
+          <a href="../contacts/contact.html" class="card card-6">
+            <div class="card-head">
+              <h5>Ford | $89/day</h5>
+              <p>
+                The Ford Mustang combines iconic styling with powerful performance, making it a favorite among sports car enthusiasts. With its aggressive stance and thrilling driving experience, it's sure to turn heads.
+              </p>
+            </div>
+          </a>
+          <a href="../contacts/contact.html" class="card card-7">
+            <div class="card-head">
+              <h5>Honda | $79/day</h5>
+              <p>
+                The Honda Civic is known for its reliability, practicality, and fuel efficiency. With its comfortable interior and smooth handling, it's an excellent choice for daily driving.
+              </p>
+            </div>
+          </a>
+          <a href="../contacts/contact.html" class="card card-8">
+            <div class="card-head">
+              <h5>Nissan | $60/day</h5>
+              <p>
+                The Nissan Altima offers a comfortable ride, spacious interior, and advanced safety features. With its efficient engine options and modern design, it's a compelling choice in the midsize sedan segment.
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

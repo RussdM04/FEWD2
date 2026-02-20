@@ -1,0 +1,291 @@
+@import url("https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;700&display=swap");
+
+* {
+  height: auto;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Titillium Web", sans-serif;
+  scroll-padding-top: 2rem;
+  scroll-behavior: smooth;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  padding-left: 8%;
+  padding-right: 8%;
+  width: 100%;
+  position: absolute;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(./images/bg.jpg);
+  background-position: center center;
+  background-size: cover;
+  position: relative;
+  background-attachment: fixed;
+}
+
+p {
+  font-size: 10px;
+  color: #fff;
+  line-height: 16px;
+}
+
+.btn {
+  padding: 12px 28px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 30px;
+  cursor: pointer;
+  color: black;
+  background-color: #fff;
+  border-radius: 20px;
+  border: 1px solid red;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: black;
+  color: #fff;
+  border-color: #fff;
+  transition: 0.5s;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 12%;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  column-gap: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: ease 0.5s;
+}
+
+nav ul li a:hover {
+  color: black;
+  text-decoration: none;
+}
+
+.row {
+  display: flex;
+  column-gap: 10px;
+  height: 88%;
+  align-items: center;
+  margin-bottom: auto;
+}
+
+.col {
+  flex-basis: 50%;
+}
+
+h1 {
+  color: #fff;
+  font-size: 100px;
+}
+
+.desc {
+  font-size: 16px;
+}
+
+.cards {
+  max-width: 500px;
+  margin: auto;
+}
+
+.card {
+  width: 200px;
+  height: 230px;
+  display: inline-block;
+  background-image: url;
+  border-radius: 10px;
+  padding: 15px 25px;
+  cursor: pointer;
+  background-position: center;
+  background-size: cover;
+  border: 1px solid red;
+  position: relative;
+  transition: ease 0.5s;
+  margin: 10px 15px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #fff;
+}
+
+.card .card-head {
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px;
+}
+
+.card .card-bottom {
+  position: absolute;
+  bottom: 26px;
+}
+
+.card.card-1 {
+  background-image: url(./images/pic-1.jpg);
+}
+
+.card.card-2 {
+  background-image: url(./images/pic-2.jpg);
+}
+
+.card.card-3 {
+  background-image: url(./images/pic-3.jpg);
+}
+
+.card.card-4 {
+  background-image: url(./images/pic-4.jpg);
+}
+
+.reservation-bar {
+  display: flex;
+  align-items:center;
+  justify-content: space-between;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 8px;
+  border-radius: 20px;
+  margin-top: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.reservation-bar form {
+  display: flex;
+  align-items: center;
+}
+
+.reservation-bar input[type="date"],
+.reservation-bar select {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.reservation-bar button {
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+.reservation-bar input[type="date"],
+.reservation-bar select {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.reservation-bar button {
+  padding: 8px 20px;
+  border: none;
+  background-color: #ff5555;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.reservation-bar button:hover {
+  background-color: #ff3333;
+}
+.reservation-bar form {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: top;
+}
+#country {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+option {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 30px;
+}
+
+.footer-col {
+  width: 25%;
+  float: left;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+.footer-col h4 {
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.footer-col ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  line-height: 2em;
+}
+
+.footer-col ul li a {
+  color: #bbb;
+  transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #fff;
+}
+.social-links {
+  display: flex;
+  justify-content:  space-between;
+}
+.social-links a {
+  color: #fff;
+  margin-right: 10px;
+  font-size: 24px;
+}
+
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.contact-form textarea {
+  height: 100px;
+}
+
+.contact-form button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #ff5555;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #333;
+  transition: 0.3s ease;
+}
+
+.footer {
+  text-decoration: none;
+  z-index: 1;
+  color: white;
+}

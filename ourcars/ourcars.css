@@ -1,0 +1,125 @@
+body {
+    width: 100%;
+    position: absolute;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url(../images/bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    position:static;
+    background-attachment: fixed;
+  }
+
+  ::-webkit-scrollbar {
+    display: none;
+    visibility: hidden;
+    opacity: 0
+  }
+
+
+.col {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: auto; 
+    margin-right: auto; 
+}
+
+
+.card {
+    width: 200px;
+    height: 230px;
+    background-image: url;
+    border-radius: 10px;
+    padding: 15px 25px;
+    cursor: pointer;
+    background-position: center;
+    background-size: cover;
+    border: 1px solid red;
+    position: relative;
+    transition: ease 0.5s;
+    margin: 10px 15px;
+
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #fff;
+}
+
+.card .card-head {
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #fff;
+    border: solid 1px rgba(0, 0, 0, 0.4);
+    margin: 0;
+    border-radius: 10px;
+    align-items:end;
+}
+
+.card .card-bottom {
+    position: absolute;
+    bottom: 26px;
+}
+
+.card-bottom {
+    position: absolute;
+    bottom: 26px;
+}
+
+.cards a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+.card-bottom .btn {
+    padding: 8px 16px;
+    border: none;
+    background-color: #ff5555;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card-bottom .btn:hover {
+    background-color: #ff3333;
+}
+
+.card.card-1 {
+    background-image: url(../images/pic-1.jpg);
+}
+
+.card.card-2 {
+    background-image: url(../images/pic-2.jpg);
+}
+
+.card.card-3 {
+    background-image: url(../images/pic-3.jpg);
+}
+
+.card.card-4 {
+    background-image: url(../images/pic-4.jpg);
+}
+
+.card.card-5 {
+    background-image: url(../images/pic-5.jpg);
+}
+
+.card.card-6 {
+    background-image: url(../images/pic-6.jpg);
+}
+
+.card.card-7 {
+    background-image: url(../images/pic-7.jpg);
+}
+
+.card.card-8 {
+    background-image: url(../images/pic-8.jpg);
+}
