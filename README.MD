@@ -47,6 +47,8 @@ This was a pure beginner-level front-end implementation.
 ---
 
 ## 📂 Project Structure
+
+```
 FEWD2/
 │
 ├── index.html
@@ -60,6 +62,7 @@ FEWD2/
 ├── termsOfServices/
 │
 └── images/
+```
 
 
 Each section contains its own HTML and CSS files to maintain modular organization.
